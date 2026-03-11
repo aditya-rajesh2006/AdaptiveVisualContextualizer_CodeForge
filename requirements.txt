@@ -1,0 +1,6 @@
+pyqt6
+mss
+pillow
+opencv-python
+pytesseract
+numpy
